@@ -1,5 +1,5 @@
 
-[Project Prototypes](https://github.com/Princekelsey/free-zone/issues/1)
+[Project Prototypes](https://docs.google.com/document/d/1BEGgo_J1vtNQNZvG43cFY3ggU4FiGVP9QmhLggDxo7Q/edit?usp=sharing)
 ## Project Topic: 
 A web application that gives young people access to sexual and reproductive health products with complete anonymity.
 

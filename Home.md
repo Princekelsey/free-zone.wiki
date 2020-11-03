@@ -1,7 +1,7 @@
 
 [Project Prototypes](https://docs.google.com/document/d/1BEGgo_J1vtNQNZvG43cFY3ggU4FiGVP9QmhLggDxo7Q/edit?usp=sharing)
 ## Project Topic: 
-A web application that gives young people access to sexual and reproductive health information and products with complete anonymity.
+A web application that gives young people access to sexual and reproductive health information and products while maintaining complete anonymity.
 
 ## Issue To Resolve
 In Nigeria and in most part Africa, there is a stereotype about talking about sex and reproductive health especially among young people. Sexual and reproductive health information/education have not been seen as something that is of necessity and this have led to high number of death among young girls due to unsafe abortion, unwanted pregnancy and lack of heathy sexual and reproductive health among both male and female. <br>

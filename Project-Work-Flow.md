@@ -1,3 +1,11 @@
+
+## Plan for 20 - 24 October 2020
+* 20 - Adding updating and posting of chat message to Chat room route. Done
+* 21 - Adding of image upload route to chat room and consultants. Done
+* 22 - Adding of private message route. Done
+* 23 - Adding updating of consultant details. Done
+* 24 - Adding pusher listener to database events. Done
+
 ## Current Progress
 * Created project structure
 * Created Client and Server folders
@@ -8,10 +16,6 @@
 * Created Consultants routes (Register and login)
 * Added Cookies, Password hashing and JWT Authentication
 * Created Chat Room routes (Creating new chat room, finding a chat room by roomId and authorId, adding members to chat room and deleting of chat room)
-
-## Plan for 20 - 24 October 2020
-* 20 - Adding updating and posting of chat message to Chat room route
-* 21 - Adding of image upload route to chat room and consultants
-* 22 - Adding of private message route
-* 23 - Adding updating of consultant details
-* 24 - Adding pusher listener to database events
+* Created application frontend and components
+* Connected Frontend to Backend
+* Deployed Backend Api to heroku

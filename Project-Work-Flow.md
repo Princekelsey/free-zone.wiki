@@ -14,6 +14,7 @@
 * Created User, Consultant and Chat Room Database Schema
 * Created User routes (User registration and login)
 * Created Consultants routes (Register and login)
+* Created all the different routes for Backend API
 * Added Cookies, Password hashing and JWT Authentication
 * Created Chat Room routes (Creating new chat room, finding a chat room by roomId and authorId, adding members to chat room and deleting of chat room)
 * Created application frontend and components

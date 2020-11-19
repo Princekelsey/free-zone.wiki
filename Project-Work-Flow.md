@@ -20,3 +20,4 @@
 * Created application frontend and components
 * Connected Frontend to Backend
 * Deployed Backend Api to heroku
+* Deployed Frontend to Netlify
